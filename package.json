@@ -1,0 +1,26 @@
+{
+  "name": "discord-dashboard-bot",
+  "version": "1.0.0",
+  "description": "Discord bot dashboard backend with embed sender and welcome system",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "discord.js": "^14.14.1",
+    "body-parser": "^1.20.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express-session": "^1.17.3",
+    "axios": "^1.6.2",
+    "@discordjs/voice": "^0.16.1",
+    "play-dl": "^1.9.7",
+    "ffmpeg-static": "^5.2.0",
+    "libsodium-wrappers": "^0.7.13"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
